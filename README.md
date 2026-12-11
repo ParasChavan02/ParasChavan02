@@ -7,12 +7,18 @@ I enjoy turning complex problems into clean, maintainable software — from back
 - 🔭 Building **[MergePilot AI](https://github.com/ParasChavan02/MergePilot-AI)** — GitHub developer intelligence and AI-assisted code review.
 - ⚙️ Working with **Node.js, TypeScript, Python, and FastAPI**.
 - 🌱 Exploring **distributed systems, system design, and applied AI**.
-- 📄 Co-authored research on **UrbanCool**, published on IEEE Xplore.
--  © Copyright registered with the Government of India for **UrbanCool — AI-Driven Responsive Cooling System** (Certificate No. LD-20260196617).
+  
 
 ### 🛠️ Tech Stack
 
 `TypeScript` `JavaScript` `Python` `Node.js` `FastAPI` `React` `PostgreSQL` `MongoDB` `Redis` `Docker` `AWS`
+
+## 🔬 Research & Intellectual Property
+
+- 📄 [IEEE Research Paper — UrbanCool: AI-Driven Responsive Cooling System](https://ieeexplore.ieee.org/document/11507747)
+- © [Government of India Copyright Certificate — UrbanCool](https://drive.google.com/file/d/1ynnUYZnBgFpU9X-bTWuDL-m4i48lcS88/view?usp=sharing)
+
+
 
 <h2>🌐 Connect With Me</h2>
 
