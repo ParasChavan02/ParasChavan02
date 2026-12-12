@@ -15,8 +15,8 @@ I enjoy turning complex problems into clean, maintainable software — from back
 
 ## 🔬 Research & Intellectual Property
 
-- 📄 [IEEE Research Paper — UrbanCool: AI-Driven Responsive Cooling System](https://ieeexplore.ieee.org/document/11507747)
-- © [Government of India Copyright Certificate — UrbanCool](https://drive.google.com/file/d/1ynnUYZnBgFpU9X-bTWuDL-m4i48lcS88/view?usp=sharing)
+-  [IEEE Research Paper — UrbanCool: AI-Driven Responsive Cooling System](https://ieeexplore.ieee.org/document/11507747)
+-  [Government of India Copyright Certificate — UrbanCool](https://drive.google.com/file/d/1ynnUYZnBgFpU9X-bTWuDL-m4i48lcS88/view?usp=sharing)
 
 
 
