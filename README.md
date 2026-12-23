@@ -17,8 +17,16 @@ I enjoy turning complex problems into clean, maintainable software — from back
 
 -  [IEEE Research Paper — UrbanCool: AI-Driven Responsive Cooling System](https://ieeexplore.ieee.org/document/11507747)
 -  [Government of India Copyright Certificate — UrbanCool](https://drive.google.com/file/d/1ynnUYZnBgFpU9X-bTWuDL-m4i48lcS88/view?usp=sharing)
+  
 
+## 🌍 Open Source Contributions
 
+| Repository | Contribution | Pull Request |
+|:---|:---|:---:|
+| **Apache Camel K** | Camel K codebase contribution | [#7049](https://github.com/apache/camel-k/pull/7049) |
+| **Microsoft VS Code** | Chat agent session timestamp display setting | [#353427](https://github.com/microsoft/vscode/pull/353427) |
+| **FOSSASIA Eventyay** | Real-time password validation feedback | [#8423](https://github.com/fossasia/eventyay/pull/8423) |
+| **Mozark AI Optics Framework** | Playwright WebKit interaction stability improvements | [#1026](https://github.com/mozarkai/optics-framework/pull/1026) |
 
 <h2>🌐 Connect With Me</h2>
 
